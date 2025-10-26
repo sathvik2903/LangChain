@@ -1,0 +1,6 @@
+cohere
+langchain
+langchain-cohere
+sympy
+wikipedia
+python-dotenv
